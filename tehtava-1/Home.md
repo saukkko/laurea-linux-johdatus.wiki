@@ -10,4 +10,3 @@ Sisällys
    1. [LibreHunt](oma-jakeluni/librehunt.md)
    2. [Distrochooser](oma-jakeluni/distrochooser.md)
 3. [Yhteenveto](yhteenveto.md)
-
