@@ -24,3 +24,11 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
   - [Linux Azuressa](tehtaevae-2.3-linuxin-asentaminen-vaihtoehtoja/linux-azuressa.md)
   - [Asennus USB-tikulle](tehtaevae-2.3-linuxin-asentaminen-vaihtoehtoja/asennus-usb-tikulle.md)
 - [Kuka?](kuka.md)
+
+# TODO
+
+Keskeneräiset asiat
+
+- [ ] viimeistele migraatio gitbookista
+- [ ] korjaa kuvat
+- [ ] korjaa kaikkien sisällysluetteloiden linkit
