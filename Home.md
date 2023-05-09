@@ -29,6 +29,11 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
   - [Tiedostojen pakkaaminen ja purkaminen](3.1---Komentorivin-käyttö#tiedostojen-pakkaaminen-ja-purkaminen)
   - [Tiedostojen ja hakemistojen oikeudet](3.1---Komentorivin-käyttö#tiedostojen-ja-hakemistojen-oikeudet)
 - [Tehtävä 3.2 - Komentorivityökaluja: GREP, SED, AWK](3.2---Komentorivityökaluja---GREP,-SED,-AWK)
+  - [GREP, SED ja AWK](3.2---Komentorivityökaluja---GREP,-SED,-AWK#grep,-sed-ja-awk)
+  - [Murhamysteeri](3.2---Komentorivityökaluja---GREP,-SED,-AWK#murhamysteeri)
+- [Tehtävä 3.3 - Komentorivin muokkaus ja ohjelmointi](3.3---Komentorivin-muokkaus-ja-ohjelmointi)
+  - [Komentirivin muokkausta](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentorivin-muokkausta)
+  - [Komentoriviohjelmoinnin harjoittelua](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentoriviohjelmoinnin-harjoittelua)
 - [Kuka?](Kuka)
 
 # TODO
