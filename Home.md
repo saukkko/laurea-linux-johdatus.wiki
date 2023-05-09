@@ -13,17 +13,22 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
     - [LibreHunt](Tehtävä-1.1---Linux-yleensä#librehunt)
     - [Distrochooser](Tehtävä-1.1---Linux-yleensä#distrochooser)
   - [Yhteenveto](Tehtävä-1.1---Linux-yleensä#yhteenveto)
-- [Tehtävä 1.2 - Linux työmarkkinoilla](tehtaevae-1.2-linux-tyoemarkkinoilla/README.md)
-  - [Työtilanne](tehtaevae-1.2-linux-tyoemarkkinoilla/tyoetilanne.md)
-  - [Avoimet työpaikat](tehtaevae-1.2-linux-tyoemarkkinoilla/avoimet-tyoepaikat.md)
-- [Tehtävä 2.1 - Linuxin asentaminen](tehtaevae-2.1-linuxin-asentaminen/README.md)
-  - [Linux Mint](tehtaevae-2.1-linuxin-asentaminen/linux-mint.md)
-  - [Arch Linux](tehtaevae-2.1-linuxin-asentaminen/arch-linux.md)
-  - [Yhteenveto](tehtaevae-2.1-linuxin-asentaminen/yhteenveto.md)
-- [Tehtävä 2.3 - Linuxin asentaminen - vaihtoehtoja](tehtaevae-2.3-linuxin-asentaminen-vaihtoehtoja/README.md)
-  - [Linux Azuressa](tehtaevae-2.3-linuxin-asentaminen-vaihtoehtoja/linux-azuressa.md)
-  - [Asennus USB-tikulle](tehtaevae-2.3-linuxin-asentaminen-vaihtoehtoja/asennus-usb-tikulle.md)
-- [Kuka?](kuka.md)
+- [Tehtävä 1.2 - Linux työmarkkinoilla](Tehtävä-1.2---Linux-työmarkkinoilla)
+  - [Työtilanne](Tehtävä-1.2---Linux-työmarkkinoilla#työtilanne)
+  - [Avoimet työpaikat](Tehtävä-1.2---Linux-työmarkkinoilla#avoimet-työpaikat)
+- [Tehtävä 2.1 - Linuxin asentaminen](Tehtävä-2.1---Linuxin-asentaminen)
+  - [Linux Mint](Tehtävä-2.1---Linuxin-asentaminen#linux-mint)
+  - [Arch Linux](Tehtävä-2.1---Linuxin-asentaminen#arch-linux)
+  - [Yhteenveto](Tehtävä-2.1---Linuxin-asentaminen#yhteenveto)
+- [Tehtävä 2.3 - Linuxin asentaminen - vaihtoehtoja](Tehtävä-2.3---Linuxin-asentaminen---vaihtoehtoja)
+  - [Linux Azuressa](Tehtävä-2.3---Linuxin-asentaminen---vaihtoehtoja#linux-azuressa)
+  - [Asennus USB-tikulle](Tehtävä-2.3---Linuxin-asentaminen---vaihtoehtoja#asennus-usb-tikulle)
+- [Tehtävä 3.1 - Komentorivin käyttö](Tehtävä-3.1---Komentorivin-käyttö)
+  - [Komentojen putkitus ja yhdistely](Tehtävä-3.1---Komentorivin-käyttö#komentojen-putkitus-ja-yhdistely)
+  - [Tiedostojen etsiminen](Tehtävä-3.1---Komentorivin-käyttö#tiedostojen-etsiminen)
+  - [Tiedostojen pakkaaminen ja purkaminen](Tehtävä-3.1---Komentorivin-käyttö#tiedostojen-pakkaaminen-ja-purkaminen)
+  - [Tiedostojen ja hakemistojen oikeudet](Tehtävä-3.1---Komentorivin-käyttö#tiedostojen-ja-hakemistojen-oikeudet)
+- [Kuka?](Kuka)
 
 # TODO
 
@@ -31,4 +36,4 @@ Keskeneräiset asiat
 
 - [ ] viimeistele migraatio gitbookista
 - [ ] korjaa kuvat
-- [ ] korjaa kaikkien sisällysluetteloiden linkit
+- [x] korjaa kaikkien sisällysluetteloiden linkit
