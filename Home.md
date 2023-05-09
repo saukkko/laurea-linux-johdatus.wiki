@@ -32,7 +32,7 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
   - [GREP, SED ja AWK](3.2---Komentorivityökaluja---GREP,-SED,-AWK#grep,-sed-ja-awk)
   - [Murhamysteeri](3.2---Komentorivityökaluja---GREP,-SED,-AWK#murhamysteeri)
 - [Tehtävä 3.3 - Komentorivin muokkaus ja ohjelmointi](3.3---Komentorivin-muokkaus-ja-ohjelmointi)
-  - [Komentirivin muokkausta](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentorivin-muokkausta)
+  - [Komentorivin muokkausta](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentorivin-muokkausta)
   - [Komentoriviohjelmoinnin harjoittelua](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentoriviohjelmoinnin-harjoittelua)
 - [Kuka?](Kuka)
 
