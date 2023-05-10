@@ -38,6 +38,8 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
   - [Komentoriviohjelmoinnin harjoittelua](3.3---Komentorivin-muokkaus-ja-ohjelmointi#2-komentoriviohjelmoinnin-harjoittelua)
 - [Kuka?](Kuka)
 
+[]() | [Takaisin ylös](#sisällys) | [Seuraava ->](./1.1---Linux-yleensä)
+
 ---
 
 ## TODO
