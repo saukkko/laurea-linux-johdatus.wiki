@@ -2,7 +2,9 @@
 
 Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaksolle E9955-3005 / Johdatus Linux-kättöjärjestelmään.
 
-# Sisällys
+---
+
+## Sisällys
 
 - [Tehtävä 1.1 - Linux yleensä](1.1---Linux-yleensä)
   - [Jakelupaketin valinta](1.1---Linux-yleensä#jakelupaketin-valinta)
@@ -36,7 +38,9 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
   - [Komentoriviohjelmoinnin harjoittelua](3.3---Komentorivin-muokkaus-ja-ohjelmointi#komentoriviohjelmoinnin-harjoittelua)
 - [Kuka?](Kuka)
 
-# TODO
+---
+
+## TODO
 
 Keskeneräiset asiat
 
