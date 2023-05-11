@@ -49,3 +49,4 @@ Keskeneräiset asiat
 - [x] ~~viimeistele migraatio gitbookista~~
 - [ ] korjaa kuvat
 - [x] ~~korjaa kaikkien sisällysluetteloiden linkit~~
+  - [ ] varmista että kaikki linkit toimii
