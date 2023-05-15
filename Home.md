@@ -8,12 +8,12 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
 
 - [Tehtävä 1.1 - Linux yleensä](1.1---Linux-yleensä)
   - [Jakelupaketin valinta](1.1---Linux-yleensä#1-jakelupaketin-valinta)
-    - [Valinta](1.1---Linux-yleensä#valinta)
+    <!-- - [Valinta](1.1---Linux-yleensä#valinta)
     - [Sovelluksista](1.1---Linux-yleensä#valinta)
-    - [Pakettienhallinta](1.1---Linux-yleensä#pakettienhallinta)
+    - [Pakettienhallinta](1.1---Linux-yleensä#pakettienhallinta) -->
   - [Oma jakeluni](1.1---Linux-yleensä#2-oma-jakeluni)
-    - [LibreHunt](1.1---Linux-yleensä#librehunt)
-    - [Distrochooser](1.1---Linux-yleensä#distrochooser)
+    <!-- - [LibreHunt](1.1---Linux-yleensä#librehunt)
+    - [Distrochooser](1.1---Linux-yleensä#distrochooser) -->
   - [Yhteenveto](1.1---Linux-yleensä#3-yhteenveto)
 - [Tehtävä 1.2 - Linux työmarkkinoilla](1.2---Linux-työmarkkinoilla)
   - [Työtilanne](1.2---Linux-työmarkkinoilla#1-työtilanne)
@@ -46,7 +46,4 @@ Tämä on blogityylinen tehtäväpalautus Laurea-ammattikorkeakoulun optintojaks
 
 Keskeneräiset asiat
 
-- [x] ~~viimeistele migraatio gitbookista~~
-- [ ] korjaa kuvat
-- [x] ~~korjaa kaikkien sisällysluetteloiden linkit~~
-  - [ ] varmista että kaikki linkit toimii
+- [ ] varmista että kaikki linkit toimii
